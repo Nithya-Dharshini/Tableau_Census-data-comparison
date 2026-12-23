@@ -7,7 +7,6 @@
 * [Technical Aspect](#technical-aspect)
 * [Installation](#installation)
 * [Run](#run)
-* [Deployment on Heroku (Cloud)](#deployment-on-heroku-cloud)
 * [Directory Tree](#directory-tree)
 * [Bug / Feature Request](#bug--feature-request)
 * [Technologies Used](#technologies-used)
@@ -78,9 +77,6 @@ Run the notebooks in this order:
 3. `Python_Notebooks/Dimensionality_Reduction/PCA_UMAP.ipynb`
 
 Then open the `.twbx` file in `Tableau Workbook/` (macOS or Windows).
-
-## Deployment on Heroku (Cloud)
-This project is not deployed. It is a set of notebooks and a Tableau workbook rather than a web app.
 
 ## Directory Tree
 ```
