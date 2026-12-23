@@ -17,9 +17,9 @@
 
 ## Demo
 
-![Dashboard 2](images/dashboard2.png)
+![Dashboard 2](Tableau_Workbook/dashboard2.png)
 
-![Dashboard 3](images/dashboard3.png)
+![Dashboard 3](Tableau_Workbook/dashboard3.png)
 
 ## Overview
 A visual analytics study of health deprivation across 34,753 Lower Super Output Areas (LSOAs), using ONS Nomis census data from 2011 and 2021, processed with pandas, NumPy, scikit-learn, umap-learn and Matplotlib, and presented in three Tableau dashboards.
