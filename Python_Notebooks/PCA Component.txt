@@ -1,0 +1,9 @@
+component	variance_explained
+PC 1	43.3868
+PC 2	26.1547
+PC 3	11.3678
+PC 4	10.1640
+PC 5	3.1133
+PC 6	2.9336
+PC 7	1.8951
+PC 8	0.9848
