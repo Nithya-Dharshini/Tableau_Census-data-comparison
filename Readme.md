@@ -1,7 +1,7 @@
 # Health Inequality in England and Wales: Census 2011 vs 2021
 
 ## Table of Contents
-* [Demo](#demo)
+* [Preview](#preview)
 * [Overview](#overview)
 * [Motivation & Goal](#motivation--goal)
 * [Technical Aspect](#technical-aspect)
@@ -15,11 +15,11 @@
 * [License](#license)
 * [Credits](#credits)
 
-## Demo
+## Preview
 
-![Dashboard 2](Tableau_Workbook/dashboard2.png)
+![Dashboard 2](Tableau%20Workbook/dashboard2.png)
 
-![Dashboard 3](Tableau_Workbook/dashboard3.png)
+![Dashboard 3](Tableau%20Workbook/dashboard3.png)
 
 ## Overview
 A visual analytics study of health deprivation across 34,753 Lower Super Output Areas (LSOAs), using ONS Nomis census data from 2011 and 2021, processed with pandas, NumPy, scikit-learn, umap-learn and Matplotlib, and presented in three Tableau dashboards.
